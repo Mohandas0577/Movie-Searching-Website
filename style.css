@@ -1,0 +1,453 @@
+:root{
+  --white:#ffffff;
+  --active:#3257ff;
+  --linear:linear-gradient(90deg,#00ffff 0% , #ff00ff 100%);
+  --border: 1px solid #444;
+}
+
+*{
+  overflow-x: hidden;
+}
+
+body {
+  background-color: #121212;
+  color: #fff;
+  font-family:'poppins';
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #1a1a1a;
+  padding: 0 3rem;
+  border-bottom: var(--border);
+}
+
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo{
+  font: 900 normal 1.5rem 'poppins';
+  background: var(--linear);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.navlist ul{
+  display: flex;
+  column-gap: 2rem;
+}
+
+.navlist ul li{
+  list-style: none;
+}
+
+.navlist a{
+  text-decoration: none;
+  font: 900 normal 1rem 'poppins';
+  color:#8097ff;
+}
+
+.hide-search-and-filter {
+  display: none;
+}
+
+.search-and-filter {
+  text-align: center;
+  margin-top: 20px;
+}
+
+#search-box {
+  width: 50%;
+  padding: 10px;
+  background-color: #2a2a2a;
+  border: var(--border);
+  border-radius: 15px;
+  color:var(--white);
+  font: 500 normal 1rem 'poppins';
+  outline: none;
+}
+
+#search-box:focus {
+  border-color:var(--active)
+}
+
+.hide-content{
+  display: none;
+}
+
+.movie-part {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 1rem;
+  row-gap: 5rem;
+  justify-content: center;
+  padding: 30px;
+  margin-top: 2rem;
+}
+
+.movie-card {
+  width: 230px;
+  background-color: #1a1a1a;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid #333;
+  display: flex;
+  flex-direction: column;
+}
+
+.movie-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+.movie-img{
+  margin: 1rem 1rem 0 1rem;
+}
+
+.movie-img img{
+  width: 200px;
+  border-radius: 10px;
+}
+
+.movie-name{
+  font: 500 normal 1rem 'poppins';
+  margin: 0.50rem 0 0 1rem;
+}
+
+.movie-meta{
+  display: flex;
+  column-gap: 2.5rem;
+  margin: 0.50rem 0 1rem 1rem;
+}
+
+.movie-meta i{
+  color: #ffbd3d;
+  margin-right: 3px;
+}
+
+.trailer-show{
+  display: block;
+  position: relative;
+}
+
+.trailer-hide{
+  display: none;
+}
+
+#back-arrow{
+  font-size: 1.2rem;
+  font-weight: bold;
+  padding: 10px;
+  border-radius:50%;
+  background-color: var(--white);
+  color: black;
+  position: absolute;
+  left: 2rem;
+  top: 2rem;
+}
+
+.movie-trailer-details{
+  display: flex;
+  column-gap: 3rem;
+}
+
+.trailer-video{
+  margin-top: 1.5rem;
+  margin-left: 5rem;
+}
+
+.trailer-details{
+  margin-top: 1.5rem;
+  text-align: center;
+  max-width: 20vw;
+  background-color: #e1e0e0de;
+  border: 1px solid black;
+  border-radius: 15px;
+}
+
+.trailer-poster img{
+  margin: 1rem;
+  border-radius: 15px;
+  box-shadow: 0px 10px 18px rgba(0, 0, 0, 0.7);
+}
+
+.trailer-text{
+  margin: 0 1rem;
+}
+
+.trailer-text h2{
+  color: black;
+}
+
+.overview{
+  font: bold normal 1rem 'poppins';
+  color: red;
+}
+
+.trailer-overview{
+  color: black;
+}
+
+h2{
+  text-align: center;
+}
+
+footer{
+  width: 100%;
+  height: 10vh;
+  margin-top: auto;
+  background-color: #0D0D0D;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer-info{
+  font-family: 'poppins';
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.footer-info strong{
+  font-family: 'poppins';
+  color: white;
+}
+
+@media screen and (max-width:1330px){
+
+  .movie-trailer-details{
+    display: flex;
+    flex-direction: column;
+    column-gap: 0rem;
+  }
+
+  .movie-trailer{
+    margin: 2rem auto;
+  }
+
+  .trailer-video {
+    width: 80vw;
+    height: 45vw; 
+    margin: 0;
+  }
+
+  .trailer-details{
+    display: flex;
+    max-width: 90vw;
+    margin: 0 auto;
+  }
+
+  .trailer-dts-part{
+    display: flex;
+    margin-left: 2rem;
+  }
+
+  .trailer-poster{
+    max-width: 40vw;
+  }
+
+  .trailer-text{
+    max-width: 50vw;
+  }
+}
+
+@media screen and (max-width:790px){
+  .movie-card {
+    width: 200px;
+  }
+
+  .movie-part {
+    row-gap: 3rem;
+  }
+
+  .movie-img img{
+    width: 170px;
+  }
+
+  .movie-meta{
+    column-gap: 1rem;
+    margin: 0.50rem 0.50 1rem 0;
+  }
+
+  .movie-meta span{
+    font:500 normal 0.90rem 'poppins';
+  }
+  
+}
+
+@media screen and (max-width:720px){
+
+  .movie-trailer{
+    margin: 6rem auto 2rem auto;
+  } 
+}
+
+@media screen and (max-width:600px){
+
+  .trailer-poster img{
+    width: 95px;
+    margin:1.5rem 1rem;
+  }
+
+  .trailer-text h2{
+    font-size: 15px;
+  }
+
+  .overview{
+    font: bold normal 0.90rem 'poppins';
+  }
+
+  .trailer-overview{
+    font: 400 normal 0.95rem 'poppins';
+  }
+}
+
+@media screen and (max-width:480px){
+  .logo{
+    font: 900 normal 1rem 'poppins';
+  }
+  
+  .movie-card {
+    width: 170px;
+  }
+
+  .movie-img img{
+    width: 140px;
+  }
+
+  .movie-name{
+    font: 500 normal 0.80rem 'poppins';
+    margin: 0.50rem 0 0 1rem;
+  }
+
+  .movie-meta{
+    column-gap: 1rem;
+  }
+
+  .movie-meta span{
+    font:500 normal 0.70rem 'poppins';
+  }
+
+  .trailer-poster img{
+    width: 85px;
+    margin:1.5rem 0.60rem;
+  }
+
+  .footer-info{
+    font-size: 0.90rem;
+  }
+
+  .footer-info strong{
+    font-size: 0.90rem;
+  }
+
+}
+
+@media screen and (max-width:420px){
+  .movie-card {
+    width: 150px;
+  }
+
+  .movie-part {
+    row-gap: 2rem;
+  }
+
+  .movie-img img{
+    width: 120px;
+  }
+
+  .movie-name{
+    font: 500 normal 0.80rem 'poppins';
+    margin: 0.50rem 0 0 0.50rem;
+  }
+
+  .movie-meta{
+    margin: 0.50rem 0 1rem 0.50rem;
+  }
+
+  .footer-info{
+    font-size: 0.80rem;
+  }
+
+  .footer-info strong{
+    font-size: 0.80rem;
+  }
+
+  .trailer-video{
+    width: 100vw;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    font-size: 10px;
+  }
+
+  .trailer-details{
+    max-width: 80vw;
+    margin-bottom: 2rem;
+  }
+
+  .trailer-poster{
+    margin:0.50rem auto 0 auto;
+  }
+
+  .trailer-poster img{
+    width: 100px;
+  }
+
+  .trailer-dts-part{
+    flex-direction: column;
+    margin-left: 0rem;
+  }
+  
+}
+
+@media screen and (max-width:380px){
+  .movie-card {
+    width: 130px;
+  }
+
+  .movie-part {
+    row-gap: 1.50rem;
+  }
+
+  .movie-img img{
+    width: 100px;
+  }
+
+  .movie-meta span{
+    font:500 normal 0.60rem 'poppins';
+  }
+}
+
+@media screen and (max-width:340px){
+  .logo{
+    font: 900 normal 0.90rem 'poppins';
+  }
+
+  .navlist a{
+    font: 900 normal 0.90rem 'poppins';
+  }
+  .movie-card {
+    width: 110px;
+  }
+
+  .movie-part {
+    row-gap: 1rem;
+  }
+
+  .movie-img{
+    margin: 0.50rem 0.50rem 0 0.50rem;
+  }
+
+  .movie-img img{
+    width: 95px;
+  }
+
+  .movie-name{
+    font: 500 normal 0.70rem 'poppins';
+    margin: 0.50rem 0 0 1rem;
+  }
+}
